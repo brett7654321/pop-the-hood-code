@@ -38,7 +38,7 @@ end = 0
 for meters, _ in car.street:
     end += meters
     plt.axvline(end, color="red", alpha=0.4)
-plt.xlabel("Meters down the street (red lines = lights)")
+plt.xlabel("Meters down the street (upright lines = lights)")
 plt.ylabel("Miles per hour")
 plt.legend()
 plt.tight_layout()

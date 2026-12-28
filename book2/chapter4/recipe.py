@@ -18,7 +18,7 @@ axes[0].imshow(pca.mean_.reshape(8, 8), cmap="gray_r")
 axes[0].set_title("Average")
 for number, box in enumerate(axes[1:]):
     piece = pca.components_[number].reshape(8, 8)
-    box.imshow(piece, cmap="RdBu", vmin=-0.4, vmax=0.4)
+    box.imshow(piece, cmap="gray_r", vmin=-0.4, vmax=0.4)
     box.set_title(f"Piece {number + 1}")
 for box in axes:
     box.axis("off")
