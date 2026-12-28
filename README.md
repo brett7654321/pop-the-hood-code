@@ -1,4 +1,4 @@
-# Machine Learning: Pop the Hood
+# Machine Learning: Pop the Hood for Beginners
 
 These are the programs from all three books in the series:
 
